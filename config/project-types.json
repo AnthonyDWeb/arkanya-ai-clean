@@ -1,0 +1,36 @@
+{
+  "template": {
+    "local": true,
+    "github": true,
+    "vercel": false,
+    "database": false
+  },
+  "landing": {
+    "label": "Landing page",
+    "local": true,
+    "github": true,
+    "vercel": true,
+    "database": true
+  },
+  "website": {
+    "label": "Site vitrine",
+    "local": true,
+    "github": true,
+    "vercel": true,
+    "database": true
+  },
+  "ecommerce": {
+    "label": "E-commerce",
+    "local": true,
+    "github": true,
+    "vercel": true,
+    "database": true
+  },
+  "webapp": {
+    "label": "Application web",
+    "local": true,
+    "github": true,
+    "vercel": false,
+    "database": true
+  }
+}

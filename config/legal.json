@@ -1,0 +1,16 @@
+{
+  "companyName": "Nom entreprise",
+  "ownerName": "Dirigeant",
+  "legalStatus": "Auto-entrepreneur",
+  "address": "Adresse",
+  "email": "contact@email.com",
+  "phone": "",
+  "siret": "",
+  "rcs": "",
+  "website": "https://site.fr",
+  "hostName": "Vercel",
+  "hostAddress": "San Francisco, USA",
+  "hostWebsite": "https://vercel.com",
+  "dataController": "Responsable",
+  "dataEmail": "contact@email.com"
+}

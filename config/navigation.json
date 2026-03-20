@@ -1,0 +1,63 @@
+[
+  {
+    "name": "Accueil",
+    "href": "/",
+    "title": "Tableau de bord Arkanya AI",
+    "description": "Tableau de bord",
+    "index": true,
+    "sitemap": true,
+    "visible": true,
+    "type": "main"
+  },
+  {
+    "name": "Générer",
+    "href": "/generate",
+    "title": "Générer un site",
+    "description": "Créer un nouveau site automatiquement",
+    "index": false,
+    "sitemap": true,
+    "visible": true,
+    "type": "main"
+  },
+  {
+    "name": "Projets",
+    "href": "/projects",
+    "title": "Sites générés",
+    "description": "Liste des sites générés",
+    "index": false,
+    "sitemap": true,
+    "visible": true,
+    "type": "main"
+  },
+
+  {
+    "name": "Mentions légales",
+    "href": "/mentions-legales",
+    "title": "Mentions légales",
+    "description": "Informations légales",
+    "index": false,
+    "sitemap": true,
+    "visible": true,
+    "type": "legal"
+  },
+  {
+    "name": "Politique de confidentialité",
+    "href": "/politique-confidentialite",
+    "title": "Politique de confidentialité",
+    "description": "Protection des données",
+    "index": false,
+    "sitemap": true,
+    "visible": true,
+    "type": "legal"
+  },
+  {
+    "name": "CGV",
+    "href": "/cgv",
+    "title": "Conditions générales de vente",
+    "description": "Conditions générales de vente",
+    "index": false,
+    "sitemap": true,
+    "visible": true,
+    "type": "legal"
+  }
+]

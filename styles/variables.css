@@ -1,0 +1,40 @@
+:root {
+
+    /* Couleurs */
+
+    --color-bg: #f6f7f9;
+    --color-card: #ffffff;
+
+    --color-text: #111111;
+    --color-text-muted: #6b7280;
+
+    --color-border: #e5e7eb;
+
+    --color-primary: #111111;
+    --color-primary-hover: #222222;
+
+    --color-danger: #ef4444;
+    --color-danger-hover: #dc2626;
+
+
+
+    /* Radius */
+
+    --radius-sm: 6px;
+    --radius-md: 10px;
+    --radius-lg: 14px;
+
+
+
+    /* Shadow */
+
+    --shadow-card:
+            0 8px 24px rgba(0,0,0,0.06);
+
+
+
+    /* Layout */
+
+    --navbar-height: 64px;
+
+}

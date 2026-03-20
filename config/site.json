@@ -1,0 +1,11 @@
+{
+  "name": "Nom du projet",
+  "description": "Description du projet",
+  "url": "https://example.com",
+  "author": "Auteur",
+  "locale": "fr_FR",
+  "logo": "/logo.webp",
+  "logoMono": "/logo-mono.webp",
+  "logoSize": 36,
+  "ogImage": "/og-image.webp"
+}
